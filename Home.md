@@ -1,5 +1,5 @@
 
-Il programma richiede una connessione Internet stabile (ad esempio se il PC va in sospensione si disconnette) in quanto scarica a intervalli regolari le informazioni in formato GTFS dal server di Roma Servizi per la Mobilità (Società partecipata al 100% dal Comune di Roma).
+Il programma richiede una connessione Internet stabile (ad esempio se il PC va in sospensione si disconnette) in quanto scarica a intervalli regolari le informazioni in formato GTFS Realtime dal server di Roma Servizi per la Mobilità (Società partecipata al 100% dal Comune di Roma).
 
 A questi dati certificati, il programma associa poi altri dati: la rimessa da cui escono i mezzi ed il modello di autobus o tram, aggiunti dai blogger di [Odissea Quotidiana](https://www.odisseaquotidiana.com/) nel database del programma, sulla base delle segnalazioni di appassionati (quindi tra questi ultimi dati potrebbe esserci qualcosa da modificare o aggiornare).
 
