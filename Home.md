@@ -14,7 +14,7 @@ Feed Trip e Feed Vehicle sono le sorgenti dati, alla voce “Linea” c’è un 
 
 “Escludi le vetture con TripID vuoto” una vettura ferma a capolinea potrebbe non avere ancora assegnato il TripID (ovvero il codice univoco della singola corsa da Capolinea X a →Capolinea Y). Quindi finché non ha un codice assegnato, non si sa se partirà da capolinea, e su che linea.
 
-“Esporta come *.xlsx” permette di registrare tutti i dati in un file Excel con nome nel formato Feed*data*(*ora*).xlsx, salvato nella sottocartella OUTPUT (è possibile includere anche il grafico del monitoraggio). Non è possibile aprire questo file mentre il programma è in esecuzione (o il programma si blocca), ma basta fare una copia (ad esempio sul desktop) e aprire quest’ultima.
+“Esporta come *.xlsx” permette di registrare tutti i dati in un file Excel con nome nel formato Feed*data*(*ora*).xlsx, salvato nella sottocartella OUTPUT (è possibile includere anche il grafico del monitoraggio). E' possibile aprire questo file mentre il programma è in esecuzione, in questa situazione il programma non potrà aggiornarlo in tempo reale con i nuovi dati letti e sarà usato un file temporaneo: **ricordarsi** sempre di chiudere il file excel prima di uscire dal programma.
 
 “Ripeti ogni”: si può impostare l'intervallo di scansione, considerando comunque che RSM aggiorna ogni 30 secondi i files GTFS
 
@@ -58,4 +58,5 @@ In questa schermata potete vedere tutte le informazioni che vengono registrate a
 * Modello: modello di autobus o tram
 * Latitude / Longitude: sono le coordinate GPS
 
-> Il database con tutti i dati aggiuntivi sulle rimesse di provenienza ed i modelli di bus viene aggiornato periodicamente dai blogger di **[Odissea Quotidiana](https://www.odisseaquotidiana.com/)**.
+
+> _Il database con tutti i dati aggiuntivi sulle rimesse di provenienza ed i modelli di bus viene aggiornato periodicamente dai blogger di **[Odissea Quotidiana](https://www.odisseaquotidiana.com/)**_.
