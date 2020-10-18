@@ -1,5 +1,9 @@
 Il programma è in grado di rilevare le "violazioni istantanee" in base a delle regole scritte su dei file di testo all'interno della cartella `Config\Regole_Alert` e per ognuno di essi sarà creato un nuovo tab contenente le violazioni riscontrate
 
+Ogni violazione rappresentata da una riga contenente le seguenti informazioni
+Linea|Giorno|Da|VetturaDa |VetturaA
+------------- | -------------| -------------| -------------|-----------------------------
+
 
 Prendiamo ad esempio le linee garantite ai disabili.
 Le vetture **senza pedana** sono quelle della serie **5xxx**, per cui si avrà una violazione se un bus di quella serie sarà utilizzato su una linea garantita, il fle contenete gli alert deve indicare la situazione anomale per cui la regola per la linea H sarà
@@ -44,10 +48,10 @@ Scrivere altri file di alert istantaneo per verificare che su alcune linee vanga
 
 
 Per indicare tutte le linee è possibile usare il carattere *
-Es: Per sapere se sta circolando la vettura 4105 basta scrivere un nuovo file la seguente regola
+Es: Per sapere se sta circolando la vettura **4105** basta scrivere un nuovo file la seguente regola
 
 Linea|	Giorno|			Da|		A|      VetturaDa|  VetturaA
 -|-|-|-|-|-
-*|      0-1-2-3-4-5-6|  00:00|  23:59|  4105|       4105
+*|      0-1-2-3-4-5-6|  00:00|  23:59|  **4105**|       **4105**
 
 
