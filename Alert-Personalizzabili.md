@@ -49,7 +49,7 @@ che corrisponde al file Garantite.txt
 Scrivere altri file di alert istantaneo per verificare che su alcune linee vangano usato solo vetture lunghe/corte oppure a 2 porte o elettriche è semplice: basta salvare il file delle violazioni nella cartella `Config\Regole_Alert` ed al riavvio del programma il nuovo tab apparirà automaticamente.
 
 
-Per indicare tutte le linee è possibile usare il carattere *
+Per indicare tutte le linee è possibile usare il carattere `*`
 Es: Per sapere se sta circolando la vettura **4105** basta scrivere un nuovo file la seguente regola
 
 Linea|	Giorno|			Da|		A|      VetturaDa|  VetturaA
