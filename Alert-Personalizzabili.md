@@ -1,17 +1,19 @@
-Il programma è in grado di rilevare le "violazioni istantanee" in base a delle regole scritte su dei file di testo all'interno della cartella `Config\Regole_Alert` e per ognuno di essi sarà creato un nuovo tab contenente le violazioni riscontrate
+Il programma è in grado di rilevare le "violazioni istantanee" in base a delle regole scritte su dei file di testo (all'interno della cartella `Config\Regole_Alert`) e di riportarlo nel relativo tab; gli alert del file **`Garantite.txt`** sono riportati nel tab **`Garantite`**
 
-Ogni violazione rappresentata da una riga contenente le seguenti informazioni
+Ogni violazione è rappresentata da una riga contenente le seguenti informazioni
 Linea|Giorno|Da|VetturaDa |VetturaA
 ------------- | -------------| -------------| -------------|-----------------------------
 
 
-Prendiamo ad esempio le linee garantite ai disabili.
-Le vetture **senza pedana** sono quelle della serie **5xxx**, per cui si avrà una violazione se un bus di quella serie sarà utilizzato su una linea garantita, il fle contenete gli alert deve indicare la situazione anomale per cui la regola per la linea H sarà
+Continuando ad analizzare le linee garantite ai disabili, le vetture **senza pedana** sono quelle della serie **5xxx**, per cui si avrà una violazione se un bus di quella serie è utilizzato su una delle linea garantitea.
+
+_Il fle contenete gli alert deve indicare la situazione anomale per cui la regola per la linea **H** sarà_
 Linea|Giorno|Da|VetturaDa |VetturaA
 ------------- | -------------| -------------| -------------|-----------------------------
-H|      0-1-2-3-4-5-6|          00:00|    23:59|         5000|    6000
+**H**|      0-1-2-3-4-5-6|          00:00|    23:59|         5000|    6000
 
 con questa regola stiamo dicendo che se nella linea H in un qualsiasi giorno della settimana(0-1-2-3-4-5-6) in qualsiasi orario (dalle 00:00 a 23:59:59) è rilevata una vettura della serie 5xxx (matricola compresa tra 5000 e 6000) allora segnala l'errore nel relativo tab
+
 
 Ripetendo lo stesso discorso per le altre linee si ottiene
 
