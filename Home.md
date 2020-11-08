@@ -46,7 +46,7 @@ In questa schermata potete vedere tutte le informazioni che vengono registrate a
 * RouteId: codice che identifica il percorso di una linea. Se cambia il percorso, cambia RouteId
 * Linea: la linea assegnata al mezzo
 * Gestore: ATAC o Roma TPL
-* DirectionID: dato non trasmesso da RSM
+* DirectionID: i possibili valori sono 0 o 1 ed indicano la direzione della corsa (andata o ritorno) ~dato non trasmesso da RSM~
 * CurrentStop: numero progressivo di fermata a cui si trova il bus
 * Congestion: dato non trasmesso da RSM
 * OccupancyStatus: quanto è pieno l’autobus (non tutti i mezzi trasmettono questo dato)
