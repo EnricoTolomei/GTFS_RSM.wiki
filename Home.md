@@ -1,7 +1,7 @@
 
 Il programma richiede una connessione Internet stabile (ad esempio se il PC va in sospensione si disconnette) in quanto scarica a intervalli regolari le informazioni in formato GTFS Realtime dal server di Roma Servizi per la Mobilità (Società partecipata al 100% dal Comune di Roma).
 
-A questi dati certificati, il programma associa poi altri dati: la rimessa da cui escono i mezzi ed il modello di autobus o tram, aggiunti dai blogger di [Odissea Quotidiana](https://www.odisseaquotidiana.com/) nel database del programma, sulla base delle segnalazioni di appassionati (quindi tra questi ultimi dati potrebbe esserci qualcosa da modificare o aggiornare).
+A questi dati certificati, il programma associa poi altri dati: la rimessa da cui escono i mezzi ed il modello di autobus o tram sulla base delle segnalazioni di appassionati (quindi tra questi ultimi dati potrebbe esserci qualcosa da modificare o aggiornare e nel caso siamo accettiamo volentieri migliorie).
 
 Per lanciare il programma bisogna cliccare sul file AtacFeed.exe, si aprirà questa schermata:
 ![Immagine 2020-09-29 225003](https://user-images.githubusercontent.com/48106183/94614958-3fe99a00-02a7-11eb-8b2c-894565ce04d9.png)
