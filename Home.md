@@ -59,4 +59,4 @@ In questa schermata potete vedere tutte le informazioni che vengono registrate a
 * Latitude / Longitude: sono le coordinate GPS
 
 
-> _Il database con tutti i dati aggiuntivi sulle rimesse di provenienza ed i modelli di bus viene aggiornato periodicamente dai blogger di **[Odissea Quotidiana](https://www.odisseaquotidiana.com/)**_.
+> _Il database con tutti i dati aggiuntivi sulle rimesse di provenienza ed i modelli di bus viene aggiornato periodicamente dai utenti ed appassionati del traporto pubblico_.
